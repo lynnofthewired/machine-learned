@@ -6,7 +6,7 @@ html {
 
 body {
     background:
-        linear-gradient(180deg, #000822, #100700, #000822);
+        linear-gradient(90deg, #000822, #100700 66%, #000822);
     background-blend-mode: normal;
     color: #fffd;
     display: flex;
